@@ -48,7 +48,9 @@ Body text here.
 ```
 
 It appears on `/posts/` automatically, at `/posts/YYYY/slug/`. Post images go
-in `assets/img/<slug>/`.
+in `assets/img/<slug>/`. The `title` and `description` are also what link
+previews (X, Slack, iMessage, ...) show, via the Open Graph tags in
+`head.html`, so give every post and page a description.
 
 **Add a figure to a post.**
 
