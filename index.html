@@ -21,6 +21,31 @@
 <meta name="description" content="Evan Conway — interpretability research. MATS 11.0 scholar in the OpenAI stream, previously robotics and math research." />
 
 <!--
+  Link previews: the card that X, Slack, Discord, iMessage, LinkedIn,
+  Facebook, etc. show when someone pastes a link to this site. They all read
+  Open Graph (og:*); X additionally wants twitter:card, and falls back to the
+  og: tags for everything else. Title and description come from each page's
+  front matter, so a new post gets a card without any extra work.
+
+  The image is the headline's "E" (Vollkorn 600, ink on paper) at 1200px.
+  It is square because twitter:card "summary" shows a square thumbnail beside
+  the text; the other sites show a square image as a thumbnail too. It has to
+  be a PNG/JPG at an absolute URL -- no crawler accepts svg or a relative path.
+  Width and height let Facebook and LinkedIn draw the card on the first share
+  instead of only after they have fetched the image.
+-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Evan Conway" />
+<meta property="og:title" content="Evan Conway" />
+<meta property="og:description" content="Evan Conway — interpretability research. MATS 11.0 scholar in the OpenAI stream, previously robotics and math research." />
+<meta property="og:url" content="https://evanjayconway.com/" />
+<meta property="og:image" content="https://evanjayconway.com/assets/img/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="The letter E" />
+<meta name="twitter:card" content="summary" />
+
+<!--
   The tab icon: the site's initial in Vollkorn, drawn as a path so it does not
   depend on the font loading. One svg covers every current browser; the png is
   for iOS home screens, which do not take svg.
@@ -43,7 +68,7 @@
   cached stylesheet after a rebuild, which during development means every
   change appears not to have worked until a hard reload.
 -->
-<link rel="stylesheet" href="/assets/css/main.css?v=1795298361" />
+<link rel="stylesheet" href="/assets/css/main.css?v=1796253442" />
 
 <!--
   MathJax renders the LaTeX in posts.
@@ -192,7 +217,7 @@
   })();
 </script>
 
-<script src="/assets/js/tree.js?v=1795298361" defer></script>
+<script src="/assets/js/tree.js?v=1796253442" defer></script>
 
     </main>
 
